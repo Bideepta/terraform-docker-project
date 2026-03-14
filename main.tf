@@ -27,6 +27,8 @@ resource "docker_image" "redis" {
   name = "redis:latest"
 }
 
+#nginx server
+
 output "nginx_url" {
   value = "http://localhost:9090"
 }
